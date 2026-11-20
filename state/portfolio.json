@@ -4,24 +4,9 @@
   "h10": 2427.67212,
   "h20": 2240.4630662578584,
   "h50": 2397.8544117317206,
-  "h100": 2054.2815341110245
+  "h100": 2372.6128841110244
  },
- "positions": [
-  {
-   "id": "70b1fc62",
-   "ticker": "TUPRS",
-   "strategy": "h100",
-   "entry_date": "2026-10-05",
-   "entry_price": 385.385,
-   "lots": 1,
-   "cost": 385.38,
-   "stop": 318.65,
-   "target": null,
-   "max_days": 100,
-   "days_held": 19,
-   "reason": "6 aylık getiri %47.7, BIST 30'da 1. sırada"
-  }
- ],
+ "positions": [],
  "pending": [],
  "closed": [
   {
@@ -289,6 +274,25 @@
    "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
    "pnl": -26.1,
    "pnl_pct": -3.67
+  },
+  {
+   "id": "70b1fc62",
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "entry_date": "2026-10-05",
+   "entry_price": 385.385,
+   "lots": 1,
+   "cost": 385.38,
+   "stop": 318.65,
+   "target": null,
+   "max_days": 100,
+   "days_held": 19,
+   "reason": "6 aylık getiri %47.7, BIST 30'da 1. sırada",
+   "exit_date": "2026-11-20",
+   "exit_price": 318.3313,
+   "exit_reason": "Zarar durdur (stop)",
+   "pnl": -67.05,
+   "pnl_pct": -17.4
   }
  ],
  "history": [
