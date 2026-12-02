@@ -10,47 +10,58 @@
  "pending": [
   {
    "ticker": "TAVHL",
+   "strategy": "h20",
+   "price": 301.0,
+   "stop": 276.27,
+   "target": 340.56,
+   "max_days": 20,
+   "score": 5.169,
+   "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı",
+   "signal_date": "2026-12-02"
+  },
+  {
+   "ticker": "TAVHL",
    "strategy": "h50",
-   "price": 289.25,
-   "stop": 261.07,
+   "price": 301.0,
+   "stop": 271.33,
    "target": null,
    "max_days": 50,
-   "score": 11.143,
-   "reason": "3 aylık getiri %11.1, BIST 30'da 1. sırada",
-   "signal_date": "2026-12-01"
+   "score": 13.052,
+   "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-02"
   },
   {
    "ticker": "GARAN",
    "strategy": "h50",
-   "price": 142.39999389648438,
-   "stop": 127.9,
+   "price": 143.1999969482422,
+   "stop": 129.44,
    "target": null,
    "max_days": 50,
-   "score": 7.148,
-   "reason": "3 aylık getiri %7.1, BIST 30'da 2. sırada",
-   "signal_date": "2026-12-01"
+   "score": 8.98,
+   "reason": "3 aylık getiri %9.0, BIST 30'da 2. sırada",
+   "signal_date": "2026-12-02"
   },
   {
    "ticker": "TUPRS",
    "strategy": "h100",
-   "price": 339.0,
-   "stop": 288.15,
+   "price": 351.75,
+   "stop": 301.29,
    "target": null,
    "max_days": 100,
-   "score": 42.497,
-   "reason": "6 aylık getiri %42.5, BIST 30'da 1. sırada",
-   "signal_date": "2026-12-01"
+   "score": 46.076,
+   "reason": "6 aylık getiri %46.1, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-02"
   },
   {
    "ticker": "GARAN",
    "strategy": "h100",
-   "price": 142.39999389648438,
-   "stop": 123.06,
+   "price": 143.1999969482422,
+   "stop": 124.86,
    "target": null,
    "max_days": 100,
-   "score": 13.106,
-   "reason": "6 aylık getiri %13.1, BIST 30'da 2. sırada",
-   "signal_date": "2026-12-01"
+   "score": 14.56,
+   "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada",
+   "signal_date": "2026-12-02"
   }
  ],
  "closed": [
@@ -529,6 +540,15 @@
    "h50": 2397.85,
    "h100": 2372.61,
    "bench": 14013.150390625
+  },
+  {
+   "date": "2026-12-02",
+   "total": 9438.6,
+   "h10": 2427.67,
+   "h20": 2240.46,
+   "h50": 2397.85,
+   "h100": 2372.61,
+   "bench": 13982.849609375
   }
  ],
  "alerts": {},
@@ -538,6 +558,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-01"
+  "last_eod": "2026-12-02"
  }
 }
