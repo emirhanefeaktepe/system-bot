@@ -4,7 +4,7 @@
   "h10": 2427.67212,
   "h20": 1325.2988162578586,
   "h50": 340.7493128547678,
-  "h100": 821.4632474533098
+  "h100": 1473.8102474533098
  },
  "positions": [
   {
@@ -18,7 +18,7 @@
    "stop": 280.32,
    "target": 344.61,
    "max_days": 20,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı"
   },
   {
@@ -32,7 +32,7 @@
    "stop": 275.38,
    "target": null,
    "max_days": 50,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada"
   },
   {
@@ -46,22 +46,8 @@
    "stop": 128.98,
    "target": null,
    "max_days": 50,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "3 aylık getiri %9.0, BIST 30'da 2. sırada"
-  },
-  {
-   "id": "8dec219a",
-   "ticker": "TUPRS",
-   "strategy": "h100",
-   "entry_date": "2026-12-03",
-   "entry_price": 347.347,
-   "lots": 2,
-   "cost": 694.69,
-   "stop": 296.89,
-   "target": null,
-   "max_days": 100,
-   "days_held": 0,
-   "reason": "6 aylık getiri %46.1, BIST 30'da 1. sırada"
   },
   {
    "id": "13cde43a",
@@ -74,11 +60,23 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "price": 326.5,
+   "stop": 272.29,
+   "target": null,
+   "max_days": 100,
+   "score": 36.725,
+   "reason": "6 aylık getiri %36.7, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-03"
+  }
+ ],
  "closed": [
   {
    "id": "2f346326",
@@ -364,6 +362,25 @@
    "exit_reason": "Zarar durdur (stop)",
    "pnl": -67.05,
    "pnl_pct": -17.4
+  },
+  {
+   "id": "8dec219a",
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "entry_date": "2026-12-03",
+   "entry_price": 347.347,
+   "lots": 2,
+   "cost": 694.69,
+   "stop": 296.89,
+   "target": null,
+   "max_days": 100,
+   "days_held": 1,
+   "reason": "6 aylık getiri %46.1, BIST 30'da 1. sırada",
+   "exit_date": "2026-12-03",
+   "exit_price": 326.1735,
+   "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
+   "pnl": -42.34,
+   "pnl_pct": -6.1
   }
  ],
  "history": [
@@ -564,6 +581,15 @@
    "h50": 2397.85,
    "h100": 2372.61,
    "bench": 13982.849609375
+  },
+  {
+   "date": "2026-12-03",
+   "total": 9285.53,
+   "h10": 2427.67,
+   "h20": 2204.3,
+   "h50": 2339.75,
+   "h100": 2313.81,
+   "bench": 13665.1904296875
   }
  ],
  "alerts": {},
@@ -573,6 +599,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-02"
+  "last_eod": "2026-12-03"
  }
 }
