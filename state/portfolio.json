@@ -2,25 +2,11 @@
  "capital": 10000.0,
  "cash": {
   "h10": 2427.67212,
-  "h20": 1325.2988162578586,
+  "h20": 2165.4178562578586,
   "h50": 340.7493128547678,
   "h100": 1138.2249974533097
  },
  "positions": [
-  {
-   "id": "e60dda5c",
-   "ticker": "TAVHL",
-   "strategy": "h20",
-   "entry_date": "2026-12-03",
-   "entry_price": 305.0547,
-   "lots": 3,
-   "cost": 915.16,
-   "stop": 280.32,
-   "target": 344.61,
-   "max_days": 20,
-   "days_held": 1,
-   "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı"
-  },
   {
    "id": "4ac148e6",
    "ticker": "TAVHL",
@@ -383,6 +369,25 @@
    "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
    "pnl": -42.34,
    "pnl_pct": -6.1
+  },
+  {
+   "id": "e60dda5c",
+   "ticker": "TAVHL",
+   "strategy": "h20",
+   "entry_date": "2026-12-03",
+   "entry_price": 305.0547,
+   "lots": 3,
+   "cost": 915.16,
+   "stop": 280.32,
+   "target": 344.61,
+   "max_days": 20,
+   "days_held": 1,
+   "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı",
+   "exit_date": "2026-12-07",
+   "exit_price": 280.0397,
+   "exit_reason": "Zarar durdur (stop)",
+   "pnl": -75.04,
+   "pnl_pct": -8.2
   }
  ],
  "history": [
