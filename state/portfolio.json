@@ -18,7 +18,7 @@
    "stop": 275.38,
    "target": null,
    "max_days": 50,
-   "days_held": 2,
+   "days_held": 3,
    "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada"
   },
   {
@@ -32,21 +32,32 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 2,
+   "days_held": 3,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   }
  ],
  "pending": [
   {
+   "ticker": "GARAN",
+   "strategy": "h50",
+   "price": 139.3000030517578,
+   "stop": 126.52,
+   "target": null,
+   "max_days": 50,
+   "score": 15.219,
+   "reason": "3 aylık getiri %15.2, BIST 30'da 2. sırada",
+   "signal_date": "2026-12-15"
+  },
+  {
    "ticker": "TUPRS",
    "strategy": "h100",
-   "price": 324.25,
-   "stop": 272.34,
+   "price": 320.75,
+   "stop": 272.16,
    "target": null,
    "max_days": 100,
-   "score": 39.823,
-   "reason": "6 aylık getiri %39.8, BIST 30'da 1. sırada",
-   "signal_date": "2026-12-11"
+   "score": 43.128,
+   "reason": "6 aylık getiri %43.1, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-15"
   }
  ],
  "closed": [
@@ -628,6 +639,15 @@
    "h50": 2286.41,
    "h100": 2278.15,
    "bench": 13505.419921875
+  },
+  {
+   "date": "2026-12-15",
+   "total": 9178.95,
+   "h10": 2427.67,
+   "h20": 2165.42,
+   "h50": 2287.91,
+   "h100": 2297.95,
+   "bench": 13746.7802734375
   }
  ],
  "alerts": {},
@@ -637,6 +657,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-11"
+  "last_eod": "2026-12-15"
  }
 }
