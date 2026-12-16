@@ -18,7 +18,7 @@
    "stop": 275.38,
    "target": null,
    "max_days": 50,
-   "days_held": 3,
+   "days_held": 4,
    "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada"
   },
   {
@@ -32,7 +32,7 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 3,
+   "days_held": 4,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   }
  ],
@@ -40,24 +40,24 @@
   {
    "ticker": "GARAN",
    "strategy": "h50",
-   "price": 139.3000030517578,
-   "stop": 126.52,
+   "price": 137.89999389648438,
+   "stop": 125.82,
    "target": null,
    "max_days": 50,
-   "score": 15.219,
-   "reason": "3 aylık getiri %15.2, BIST 30'da 2. sırada",
-   "signal_date": "2026-12-15"
+   "score": 14.061,
+   "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada",
+   "signal_date": "2026-12-16"
   },
   {
    "ticker": "TUPRS",
    "strategy": "h100",
-   "price": 320.75,
-   "stop": 272.16,
+   "price": 323.25,
+   "stop": 275.88,
    "target": null,
    "max_days": 100,
-   "score": 43.128,
-   "reason": "6 aylık getiri %43.1, BIST 30'da 1. sırada",
-   "signal_date": "2026-12-15"
+   "score": 44.244,
+   "reason": "6 aylık getiri %44.2, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-16"
   }
  ],
  "closed": [
@@ -648,6 +648,15 @@
    "h50": 2287.91,
    "h100": 2297.95,
    "bench": 13746.7802734375
+  },
+  {
+   "date": "2026-12-16",
+   "total": 9170.55,
+   "h10": 2427.67,
+   "h20": 2165.42,
+   "h50": 2287.91,
+   "h100": 2289.55,
+   "bench": 13732.58984375
   }
  ],
  "alerts": {},
@@ -657,6 +666,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-15"
+  "last_eod": "2026-12-16"
  }
 }
