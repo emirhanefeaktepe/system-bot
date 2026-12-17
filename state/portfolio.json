@@ -4,7 +4,7 @@
   "h10": 2427.67212,
   "h20": 2165.4178562578586,
   "h50": 320.9557372932445,
-  "h100": 1124.8137474533096
+  "h100": 1452.7354974533096
  },
  "positions": [
   {
@@ -18,7 +18,7 @@
    "stop": 275.38,
    "target": null,
    "max_days": 50,
-   "days_held": 4,
+   "days_held": 5,
    "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada"
   },
   {
@@ -32,7 +32,7 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 4,
+   "days_held": 5,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   },
   {
@@ -46,25 +46,23 @@
    "stop": 126.26,
    "target": null,
    "max_days": 50,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada"
-  },
-  {
-   "id": "c942ee43",
-   "ticker": "TUPRS",
-   "strategy": "h100",
-   "entry_date": "2026-12-17",
-   "entry_price": 337.337,
-   "lots": 1,
-   "cost": 337.34,
-   "stop": 289.97,
-   "target": null,
-   "max_days": 100,
-   "days_held": 0,
-   "reason": "6 aylık getiri %44.2, BIST 30'da 1. sırada"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "price": 328.25,
+   "stop": 280.71,
+   "target": null,
+   "max_days": 100,
+   "score": 48.731,
+   "reason": "6 aylık getiri %48.7, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-17"
+  }
+ ],
  "closed": [
   {
    "id": "2f346326",
@@ -426,6 +424,25 @@
    "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
    "pnl": -11.66,
    "pnl_pct": -3.48
+  },
+  {
+   "id": "c942ee43",
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "entry_date": "2026-12-17",
+   "entry_price": 337.337,
+   "lots": 1,
+   "cost": 337.34,
+   "stop": 289.97,
+   "target": null,
+   "max_days": 100,
+   "days_held": 1,
+   "reason": "6 aylık getiri %44.2, BIST 30'da 1. sırada",
+   "exit_date": "2026-12-17",
+   "exit_price": 327.9217,
+   "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
+   "pnl": -9.42,
+   "pnl_pct": -2.79
   }
  ],
  "history": [
@@ -662,6 +679,15 @@
    "h50": 2287.91,
    "h100": 2289.55,
    "bench": 13732.58984375
+  },
+  {
+   "date": "2026-12-17",
+   "total": 9166.58,
+   "h10": 2427.67,
+   "h20": 2165.42,
+   "h50": 2288.56,
+   "h100": 2284.94,
+   "bench": 13711.580078125
   }
  ],
  "alerts": {},
@@ -671,6 +697,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-16"
+  "last_eod": "2026-12-17"
  }
 }
