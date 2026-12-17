@@ -3,8 +3,8 @@
  "cash": {
   "h10": 2427.67212,
   "h20": 2165.4178562578586,
-  "h50": 1427.6613128547679,
-  "h100": 1462.1507474533096
+  "h50": 320.9557372932445,
+  "h100": 1124.8137474533096
  },
  "positions": [
   {
@@ -34,32 +34,37 @@
    "max_days": 100,
    "days_held": 4,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
-  }
- ],
- "pending": [
-  {
-   "ticker": "GARAN",
-   "strategy": "h50",
-   "price": 137.89999389648438,
-   "stop": 125.82,
-   "target": null,
-   "max_days": 50,
-   "score": 14.061,
-   "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada",
-   "signal_date": "2026-12-16"
   },
   {
+   "id": "14903fa5",
+   "ticker": "GARAN",
+   "strategy": "h50",
+   "entry_date": "2026-12-17",
+   "entry_price": 138.3382,
+   "lots": 8,
+   "cost": 1106.71,
+   "stop": 126.26,
+   "target": null,
+   "max_days": 50,
+   "days_held": 0,
+   "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada"
+  },
+  {
+   "id": "c942ee43",
    "ticker": "TUPRS",
    "strategy": "h100",
-   "price": 323.25,
-   "stop": 275.88,
+   "entry_date": "2026-12-17",
+   "entry_price": 337.337,
+   "lots": 1,
+   "cost": 337.34,
+   "stop": 289.97,
    "target": null,
    "max_days": 100,
-   "score": 44.244,
-   "reason": "6 aylık getiri %44.2, BIST 30'da 1. sırada",
-   "signal_date": "2026-12-16"
+   "days_held": 0,
+   "reason": "6 aylık getiri %44.2, BIST 30'da 1. sırada"
   }
  ],
+ "pending": [],
  "closed": [
   {
    "id": "2f346326",
