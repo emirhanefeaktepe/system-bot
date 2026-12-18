@@ -4,7 +4,7 @@
   "h10": 2427.67212,
   "h20": 2165.4178562578586,
   "h50": 320.9557372932445,
-  "h100": 1109.3924974533097
+  "h100": 1456.5449974533096
  },
  "positions": [
   {
@@ -18,7 +18,7 @@
    "stop": 275.38,
    "target": null,
    "max_days": 50,
-   "days_held": 5,
+   "days_held": 6,
    "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada"
   },
   {
@@ -32,7 +32,7 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 5,
+   "days_held": 6,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   },
   {
@@ -46,25 +46,34 @@
    "stop": 126.26,
    "target": null,
    "max_days": 50,
-   "days_held": 1,
+   "days_held": 2,
    "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada"
-  },
-  {
-   "id": "225ba6bd",
-   "ticker": "TUPRS",
-   "strategy": "h100",
-   "entry_date": "2026-12-18",
-   "entry_price": 343.343,
-   "lots": 1,
-   "cost": 343.34,
-   "stop": 295.8,
-   "target": null,
-   "max_days": 100,
-   "days_held": 0,
-   "reason": "6 aylık getiri %48.7, BIST 30'da 1. sırada"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "GARAN",
+   "strategy": "h20",
+   "price": 139.8000030517578,
+   "stop": 129.9,
+   "target": 155.65,
+   "max_days": 20,
+   "score": 0.648,
+   "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı",
+   "signal_date": "2026-12-18"
+  },
+  {
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "price": 347.5,
+   "stop": 297.85,
+   "target": null,
+   "max_days": 100,
+   "score": 57.668,
+   "reason": "6 aylık getiri %57.7, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-18"
+  }
+ ],
  "closed": [
   {
    "id": "2f346326",
@@ -445,6 +454,25 @@
    "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
    "pnl": -9.42,
    "pnl_pct": -2.79
+  },
+  {
+   "id": "225ba6bd",
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "entry_date": "2026-12-18",
+   "entry_price": 343.343,
+   "lots": 1,
+   "cost": 343.34,
+   "stop": 295.8,
+   "target": null,
+   "max_days": 100,
+   "days_held": 1,
+   "reason": "6 aylık getiri %48.7, BIST 30'da 1. sırada",
+   "exit_date": "2026-12-18",
+   "exit_price": 347.1525,
+   "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
+   "pnl": 3.81,
+   "pnl_pct": 1.11
   }
  ],
  "history": [
@@ -690,17 +718,24 @@
    "h50": 2288.56,
    "h100": 2284.94,
    "bench": 13711.580078125
+  },
+  {
+   "date": "2026-12-18",
+   "total": 9180.54,
+   "h10": 2427.67,
+   "h20": 2165.42,
+   "h50": 2292.11,
+   "h100": 2295.35,
+   "bench": 13918.5498046875
   }
  ],
- "alerts": {
-  "TUPRS:+": "2026-12-18"
- },
+ "alerts": {},
  "meta": {
   "bench_start": {
    "date": "2026-10-02",
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-17"
+  "last_eod": "2026-12-18"
  }
 }
