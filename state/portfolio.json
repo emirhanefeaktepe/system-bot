@@ -3,24 +3,10 @@
  "cash": {
   "h10": 2427.67212,
   "h20": 1176.7301134905247,
-  "h50": 320.9557372932445,
-  "h100": 755.8449974533097
+  "h50": 1163.8619872932445,
+  "h100": 1453.1469974533097
  },
  "positions": [
-  {
-   "id": "4ac148e6",
-   "ticker": "TAVHL",
-   "strategy": "h50",
-   "entry_date": "2026-12-03",
-   "entry_price": 305.0547,
-   "lots": 3,
-   "cost": 915.16,
-   "stop": 275.38,
-   "target": null,
-   "max_days": 50,
-   "days_held": 6,
-   "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada"
-  },
   {
    "id": "13cde43a",
    "ticker": "GARAN",
@@ -32,7 +18,7 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 6,
+   "days_held": 7,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   },
   {
@@ -46,7 +32,7 @@
    "stop": 126.26,
    "target": null,
    "max_days": 50,
-   "days_held": 2,
+   "days_held": 3,
    "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada"
   },
   {
@@ -60,25 +46,34 @@
    "stop": 131.34,
    "target": 157.09,
    "max_days": 20,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı"
-  },
-  {
-   "id": "285d48ed",
-   "ticker": "TUPRS",
-   "strategy": "h100",
-   "entry_date": "2026-12-21",
-   "entry_price": 350.35,
-   "lots": 2,
-   "cost": 700.7,
-   "stop": 300.7,
-   "target": null,
-   "max_days": 100,
-   "days_held": 0,
-   "reason": "6 aylık getiri %57.7, BIST 30'da 1. sırada"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "THYAO",
+   "strategy": "h50",
+   "price": 339.0,
+   "stop": 310.99,
+   "target": null,
+   "max_days": 50,
+   "score": 17.504,
+   "reason": "3 aylık getiri %17.5, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-23"
+  },
+  {
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "price": 349.0,
+   "stop": 303.67,
+   "target": null,
+   "max_days": 100,
+   "score": 59.215,
+   "reason": "6 aylık getiri %59.2, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-23"
+  }
+ ],
  "closed": [
   {
    "id": "2f346326",
@@ -478,6 +473,44 @@
    "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
    "pnl": 3.81,
    "pnl_pct": 1.11
+  },
+  {
+   "id": "4ac148e6",
+   "ticker": "TAVHL",
+   "strategy": "h50",
+   "entry_date": "2026-12-03",
+   "entry_price": 305.0547,
+   "lots": 3,
+   "cost": 915.16,
+   "stop": 275.38,
+   "target": null,
+   "max_days": 50,
+   "days_held": 7,
+   "reason": "3 aylık getiri %13.1, BIST 30'da 1. sırada",
+   "exit_date": "2026-12-23",
+   "exit_price": 280.9688,
+   "exit_reason": "Fiyat 50 günlük ortalamanın altına indi",
+   "pnl": -72.25,
+   "pnl_pct": -7.9
+  },
+  {
+   "id": "285d48ed",
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "entry_date": "2026-12-21",
+   "entry_price": 350.35,
+   "lots": 2,
+   "cost": 700.7,
+   "stop": 300.7,
+   "target": null,
+   "max_days": 100,
+   "days_held": 1,
+   "reason": "6 aylık getiri %57.7, BIST 30'da 1. sırada",
+   "exit_date": "2026-12-23",
+   "exit_price": 348.651,
+   "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
+   "pnl": -3.4,
+   "pnl_pct": -0.48
   }
  ],
  "history": [
@@ -732,6 +765,15 @@
    "h50": 2292.11,
    "h100": 2295.35,
    "bench": 13918.5498046875
+  },
+  {
+   "date": "2026-12-23",
+   "total": 9146.71,
+   "h10": 2427.67,
+   "h20": 2151.83,
+   "h50": 2278.26,
+   "h100": 2288.95,
+   "bench": 13892.73046875
   }
  ],
  "alerts": {},
@@ -741,6 +783,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-18"
+  "last_eod": "2026-12-23"
  }
 }
