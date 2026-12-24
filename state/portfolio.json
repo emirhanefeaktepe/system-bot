@@ -4,7 +4,7 @@
   "h10": 2427.67212,
   "h20": 1176.7301134905247,
   "h50": 145.09423729324476,
-  "h100": 755.9504974533098
+  "h100": 1451.7539974533097
  },
  "positions": [
   {
@@ -18,7 +18,7 @@
    "stop": 124.4,
    "target": null,
    "max_days": 100,
-   "days_held": 7,
+   "days_held": 8,
    "reason": "6 aylık getiri %14.6, BIST 30'da 3. sırada"
   },
   {
@@ -32,7 +32,7 @@
    "stop": 126.26,
    "target": null,
    "max_days": 50,
-   "days_held": 3,
+   "days_held": 4,
    "reason": "3 aylık getiri %14.1, BIST 30'da 3. sırada"
   },
   {
@@ -46,7 +46,7 @@
    "stop": 131.34,
    "target": 157.09,
    "max_days": 20,
-   "days_held": 1,
+   "days_held": 2,
    "reason": "Yükseliş trendinde 20 günlük ortalamadan destek aldı"
   },
   {
@@ -60,25 +60,34 @@
    "stop": 311.58,
    "target": null,
    "max_days": 50,
-   "days_held": 0,
+   "days_held": 1,
    "reason": "3 aylık getiri %17.5, BIST 30'da 1. sırada"
-  },
-  {
-   "id": "6676fc9c",
-   "ticker": "TUPRS",
-   "strategy": "h100",
-   "entry_date": "2026-12-24",
-   "entry_price": 348.5982,
-   "lots": 2,
-   "cost": 697.2,
-   "stop": 303.27,
-   "target": null,
-   "max_days": 100,
-   "days_held": 0,
-   "reason": "6 aylık getiri %59.2, BIST 30'da 1. sırada"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "ISCTR",
+   "strategy": "h10",
+   "price": 12.979999542236328,
+   "stop": 12.14,
+   "target": 14.24,
+   "max_days": 10,
+   "score": 1.992,
+   "reason": "20 günlük zirve 12.34 kırıldı, hacim 2.0 kat",
+   "signal_date": "2026-12-24"
+  },
+  {
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "price": 348.25,
+   "stop": 303.95,
+   "target": null,
+   "max_days": 100,
+   "score": 58.801,
+   "reason": "6 aylık getiri %58.8, BIST 30'da 1. sırada",
+   "signal_date": "2026-12-24"
+  }
+ ],
  "closed": [
   {
    "id": "2f346326",
@@ -516,6 +525,25 @@
    "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
    "pnl": -3.4,
    "pnl_pct": -0.48
+  },
+  {
+   "id": "6676fc9c",
+   "ticker": "TUPRS",
+   "strategy": "h100",
+   "entry_date": "2026-12-24",
+   "entry_price": 348.5982,
+   "lots": 2,
+   "cost": 697.2,
+   "stop": 303.27,
+   "target": null,
+   "max_days": 100,
+   "days_held": 1,
+   "reason": "6 aylık getiri %59.2, BIST 30'da 1. sırada",
+   "exit_date": "2026-12-24",
+   "exit_price": 347.9017,
+   "exit_reason": "Fiyat 100 günlük ortalamanın altına indi",
+   "pnl": -1.4,
+   "pnl_pct": -0.2
   }
  ],
  "history": [
@@ -779,6 +807,15 @@
    "h50": 2278.26,
    "h100": 2288.95,
    "bench": 13892.73046875
+  },
+  {
+   "date": "2026-12-24",
+   "total": 9176.7,
+   "h10": 2427.67,
+   "h20": 2161.63,
+   "h50": 2291.44,
+   "h100": 2295.95,
+   "bench": 14071.1103515625
   }
  ],
  "alerts": {},
@@ -788,6 +825,6 @@
    "close": 15205.3896484375
   },
   "start_date": "2026-10-02",
-  "last_eod": "2026-12-23"
+  "last_eod": "2026-12-24"
  }
 }
