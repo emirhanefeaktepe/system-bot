@@ -1,10 +1,10 @@
 {
  "capital": 10000.0,
  "cash": {
-  "h10": 2427.67212,
+  "h10": 1219.5652337466433,
   "h20": 1176.7301134905247,
   "h50": 145.09423729324476,
-  "h100": 1451.7539974533097
+  "h100": 761.0639974533098
  },
  "positions": [
   {
@@ -62,32 +62,37 @@
    "max_days": 50,
    "days_held": 1,
    "reason": "3 aylık getiri %17.5, BIST 30'da 1. sırada"
-  }
- ],
- "pending": [
-  {
-   "ticker": "ISCTR",
-   "strategy": "h10",
-   "price": 12.979999542236328,
-   "stop": 12.14,
-   "target": 14.24,
-   "max_days": 10,
-   "score": 1.992,
-   "reason": "20 günlük zirve 12.34 kırıldı, hacim 2.0 kat",
-   "signal_date": "2026-12-24"
   },
   {
+   "id": "9c42cd11",
+   "ticker": "ISCTR",
+   "strategy": "h10",
+   "entry_date": "2026-12-25",
+   "entry_price": 13.4234,
+   "lots": 90,
+   "cost": 1208.11,
+   "stop": 12.58,
+   "target": 14.68,
+   "max_days": 10,
+   "days_held": 0,
+   "reason": "20 günlük zirve 12.34 kırıldı, hacim 2.0 kat"
+  },
+  {
+   "id": "453c2328",
    "ticker": "TUPRS",
    "strategy": "h100",
-   "price": 348.25,
-   "stop": 303.95,
+   "entry_date": "2026-12-25",
+   "entry_price": 345.345,
+   "lots": 2,
+   "cost": 690.69,
+   "stop": 301.04,
    "target": null,
    "max_days": 100,
-   "score": 58.801,
-   "reason": "6 aylık getiri %58.8, BIST 30'da 1. sırada",
-   "signal_date": "2026-12-24"
+   "days_held": 0,
+   "reason": "6 aylık getiri %58.8, BIST 30'da 1. sırada"
   }
  ],
+ "pending": [],
  "closed": [
   {
    "id": "2f346326",
